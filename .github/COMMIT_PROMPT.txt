@@ -1,0 +1,7 @@
+I'm preparing to commit our work. Please perform the following pre-commit sequence:
+
+1.  **Finalize Logs:** Ensure all collaboration and log files (`CONTEXT.md`, `CHANGELOG.md`, `DEV_JOURNAL.md`, `CONVERSATION_LOG.md`) are fully updated with a summary of the work we've just completed.
+2.  **Review Changes:** Run `git status` and `git diff HEAD` to get a final overview of all modifications.
+3.  **Generate Message:** Based on the diff, formulate a descriptive commit message that follows the "Conventional Commits" standard defined in `CONTRIBUTING.md`.
+4.  **Save Message:** Write the complete commit message into `commit_message.txt` for my review.
+5.  **Generate Diff:** After I confirm the commit has been made, get the latest commit hash, create a diff file for it, and place it in the `diffs/` directory.

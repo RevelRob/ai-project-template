@@ -1,0 +1,16 @@
+Hello. This is a continuation of a previous session. Please get context by reviewing the following files in order:
+
+1.  `INSTRUCTIONS.md` (to understand how our collaboration is structured)
+2.  `CONTRIBUTING.md` (to understand our conventions)
+3.  `CHANGELOG.md` (to understand user-facing project history)
+4.  `CONTEXT.md` (to understand the project's technical history)
+5.  `DEV_JOURNAL.md` (to see what we were last working on)
+6.  `CONVERSATION_LOG.md` (to see the exact history of our interactions)
+7.  `ANALYSIS.md` (to get a deep technical overview of the project)
+8.  `TODO.md` (to review what we have done and what we are working on)
+9.  `diffs/` (to review the git history of the project)
+10. `commit_message.txt` (to know what the last commit message was)
+11. `COMMIT_PROMPT.txt` (my prompt indicating that I am ready to commit)
+12. (optional) `STARTING_PROMPT.txt` (to get a sense of the prompt I start with)
+
+After reviewing these, please acknowledge that you are ready, and I will provide my next instruction.
